@@ -16,8 +16,6 @@ Hotel Booking Demand dari Kaggle.
 - Streamlit
 - Scikit-learn
 
-## Cara Menjalankan Notebook
-Buka file notebook melalui Google Colab.
 
 ## Cara Menjalankan Dashboard
 
@@ -27,8 +25,3 @@ pip install -r requirements.txt
 2. Jalankan:
 streamlit run dashboard.py
 
-## Hasil Analisis
-Isi berdasarkan hasil analisis aktual.
-
-## Kesimpulan
-Isi berdasarkan temuan proyek.
