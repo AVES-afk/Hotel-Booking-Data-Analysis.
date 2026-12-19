@@ -20,7 +20,7 @@ st.write(
 # Membaca dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("dataset/hotel_bookings.csv")
+    return pd.read_csv("hotel_bookings.csv")
 
 try:
     df = load_data()
